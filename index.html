@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Organizador Diario</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <header>
+        <h1>Organizador Diario</h1>
+        <p>Organiza tus tareas, horarios y actividades</p>
+    </header>
+
+    <main>
+
+        <section class="panel">
+
+            <input type="text" id="titulo" placeholder="Título">
+
+            <textarea id="descripcion" placeholder="Descripción"></textarea>
+
+            <div class="fila">
+
+                <input type="date" id="fecha">
+
+                <input type="time" id="hora">
+
+            </div>
+
+            <div class="fila">
+
+                <select id="categoria">
+                    <option value="Estudio">Estudio</option>
+                    <option value="Trabajo">Trabajo</option>
+                    <option value="Personal">Personal</option>
+                    <option value="Importante">Importante</option>
+                </select>
+
+                <select id="prioridad">
+                    <option value="Alta">Alta</option>
+                    <option value="Media">Media</option>
+                    <option value="Baja">Baja</option>
+                </select>
+
+            </div>
+
+            <button onclick="agregarTarea()">
+                Agregar tarea
+            </button>
+
+        </section>
+
+        <section id="contenedorTareas"></section>
+
+    </main>
+
+    <footer>
+        <p>App web creada con HTML, CSS y JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
